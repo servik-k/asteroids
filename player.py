@@ -49,8 +49,7 @@ class Player(CircleShape):
         self.position += rotated_with_speed_vector
 
     def shoot(self):
-        if self.shot_cooldown_timer > 0:
-            return
+        if self.shot_cooldown_timer > 0: return
         self.shot_cooldown_timer = PLAYER_SHOOT_COOLDOWN_SECONDS
         shot = Shot(self.position.x, self.position.y)
         shot_vector = pygame.Vector2(0, 1)
